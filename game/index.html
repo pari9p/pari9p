@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -229,6 +228,7 @@ function finishGame() {
   clearInterval(timer);
   playing = false;
   heart.disabled = true;
+  start.disabled = false;
   start.textContent = 'Play again ♡';
   message.textContent = `You collected ${score} hearts! ${score >= 30 ? 'Amazing!' : 'Cute effort!'} ♡`;
 
@@ -260,8 +260,9 @@ function beginGame() {
     timeEl.textContent = time;
 
     if (time <= 0) {
-  finishGame();
-  start.disabled = false;
+      finishGame();
+    }
+  }, 1000);
 }
 
 heart.addEventListener('click', () => {
@@ -282,14 +283,6 @@ start.addEventListener('click', () => {
     beginGame();
   }
 });
-
-const originalFinish = finishGame;
-function endGame() {
-  originalFinish();
-  start.disabled = false;
-}
-
-const originalTimer = timer;
 </script>
 </body>
 </html>
