@@ -324,7 +324,7 @@ I organize my engineering work across focused repositories and organizations.
 
 ### Collect a little love while you're here. 🎀
 
-**[♡ PLAY THE HEART COLLECTOR GAME ♡](https://pari9p.github.io/game/)**
+**[♡ PLAY THE HEART COLLECTOR GAME ♡](https://pari9p.github.io/pari9p/)**
 
 <sub>A tiny game made with HTML, CSS and JavaScript.</sub>
 
