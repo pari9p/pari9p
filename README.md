@@ -280,25 +280,31 @@ Thanks for visiting! ♡
 
 </details>
 
+
+
 ---
-
-## ♡ GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pari9p&show_icons=true&hide_border=true&bg_color=2B1020&title_color=FF8FAB&icon_color=FF5D8F&text_color=F8DCE4&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pari9p&layout=compact&hide_border=true&bg_color=2B1020&title_color=FF8FAB&text_color=F8DCE4" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=pari9p&hide_border=true&background=2B1020&ring=FF8FAB&fire=FF5D8F&currStreakLabel=FFB3C6&sideLabels=F8DCE4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CA9BAA" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pari9p&bg_color=2B1020&color=F8DCE4&line=FF5D8F&point=FFC2D1&area=true&hide_border=true" />
-
-</div>
+```text
+                            ████████
+                        ██████████████
+              ████    ██████████████████
+          ██████████████████████████████
+      ██████████████████      ████████
+    ██████████████████████    ██████
+  ████████████████████████  ██████
+      ████████████████████  ██████    ████
+      ██████████████████    ██████      ████
+        ████████████████    ██████      ██████
+      ████████████████      ██████      ██████
+      ██████████████        ████████████████
+        ██████████          ██████████████
+              ████            ████████
+              ████
+              ████
+              ██████
+            ██████████
+          ██████████████
+        ██████████
+ ```       
 
 ---
 
