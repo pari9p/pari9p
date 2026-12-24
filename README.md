@@ -320,7 +320,118 @@ I organize my engineering work across focused repositories and organizations.
 | QA / Test Automation | [Palak-test](https://github.com/Palak-test) |
 | iOS / Mobile | [palak-ios-play](https://github.com/palak-ios-play) |
 
+
 ---
+
+## ♡ ENGINEERING SKILL TREE
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/01-FF8FAB?style=for-the-badge&logo=serverfault&logoColor=2B1020"/>
+
+**BACKEND ENGINEERING**
+
+APIs · System Design
+
+Distributed Systems
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/02-C9184A?style=for-the-badge&logo=openai&logoColor=white"/>
+
+**AI / ML ENGINEERING**
+
+LLMs · AI Workflows
+
+Retrieval · ML Platforms
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/03-8F3150?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+
+**CLOUD & SYSTEMS**
+
+Cloud Architecture
+
+Kafka · Redis · Docker
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/04-FF8FAB?style=for-the-badge&logo=testinglibrary&logoColor=2B1020"/>
+
+**QUALITY ENGINEERING**
+
+API Testing · Automation
+
+Performance · CI/CD
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/05-C9184A?style=for-the-badge&logo=react&logoColor=white"/>
+
+**FULL-STACK DEVELOPMENT**
+
+Frontend · Backend
+
+Application Architecture
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/06-8F3150?style=for-the-badge&logo=apple&logoColor=white"/>
+
+**MOBILE DEVELOPMENT**
+
+iOS · Mobile Applications
+
+Communication Platforms
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## ♡ MY ENGINEERING TOOLKIT
+
+<div align="center">
+
+| DOMAIN | TOOLKIT |
+|:---|:---|
+| Backend | Node.js · Express · FastAPI · Spring |
+| AI Engineering | LLMs · PyTorch · TensorFlow |
+| Databases | PostgreSQL · MongoDB · Redis |
+| Messaging | Apache Kafka |
+| Cloud & DevOps | Docker · CI/CD · Linux |
+| Testing | pytest · Selenium · API Automation |
+| Development | Git · GitHub · Postman |
+
+</div>
+
+---
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3D1025,50:791B40,100:C9184A&height=80&section=footer&text=KEEP%20BUILDING%20%E2%99%A1&fontSize=24&fontColor=FFF0F5&fontAlignY=50" width="100%"/>
+
+<sub>✦ No final level. Just better systems, better ideas, and better code. ✦</sub>
+
+</div>
+
+
+---
+
 
 ## ♡ A LITTLE GAME?
 
