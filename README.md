@@ -545,6 +545,38 @@ A repository reserved for a VR interaction and physics-oriented project. The rep
 
 </div>
 
+## ♡ MY GITHUB ECOSYSTEM
+
+I organize my engineering work across focused repositories and organizations.
+
+<table width="100%">
+<tr>
+<td width="37%" valign="middle">
+
+| Engineering Area | Organization |
+|---|---|
+| AI / Machine Learning | [Palak-aiml](https://github.com/Palak-aiml) |
+| Backend / Cloud | [backend-with-palak](https://github.com/backend-with-palak) |
+| Full-Stack Development | [fullstack-with-PALAK](https://github.com/fullstack-with-PALAK) |
+| QA / Test Automation | [Palak-test](https://github.com/Palak-test) |
+| iOS / Mobile | [palak-ios-play](https://github.com/palak-ios-play) |
+
+</td>
+
+<td width="26%" align="center" valign="middle">
+
+<img src="./assets/pixel-heart.png" width="230" alt="Pixel heart"/>
+
+</td>
+
+<td width="37%" valign="middle">
+
+<!-- Add additional ecosystem content here if desired -->
+
+</td>
+</tr>
+</table>
+
 ```text
                            ████████
                        ██████████████
