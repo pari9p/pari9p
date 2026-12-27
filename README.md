@@ -816,6 +816,42 @@ A repository reserved for a VR interaction and physics-oriented project. The rep
 
 <div align="center">
 
+
+---
+## ♡ A LITTLE GAME?
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Developer%20Break-Heart%20Collector-9D174D?style=for-the-badge&logo=undertale&logoColor=white" />
+
+### Collect a little love while you're here. 🎀
+
+**[♡ PLAY THE HEART COLLECTOR GAME ♡](https://pari9p.github.io/pari9p/)**
+
+<sub>A tiny game made with HTML, CSS and JavaScript.</sub>
+
+</div>
+
+---
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3D1025,50:791B40,100:C9184A&height=80&section=footer&text=KEEP%20BUILDING%20%E2%99%A1&fontSize=24&fontColor=FFF0F5&fontAlignY=50" width="100%"/>
+
+<sub>✦ No final level. Just better systems, better ideas, and better code. ✦</sub>
+
+</div>
+
+</div><br>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
+---
+
+
+
 ## ♡ THE VISUAL SIDE OF ENGINEERING
 
 <sub>A LITTLE PIXEL ART BETWEEN THE CODE</sub>
