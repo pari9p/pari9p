@@ -1,7 +1,7 @@
-
 <!--
   PALAK O BEHL — GitHub Profile
   Theme: Cherry Pink × Burgundy
+  Structure: Engineering Profile + Complete Repository Showcase
 -->
 
 <div align="center">
@@ -10,9 +10,9 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=FF8FAB&center=true&vCenter=true&width=750&lines=Designing+scalable+backend+systems+%E2%9C%A6;Building+intelligent+AI+%26+LLM+applications;Exploring+distributed+systems+%26+cloud+architecture;Engineering+reliable+software%2C+one+system+at+a+time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=FF8FAB&center=true&vCenter=true&width=750&lines=Designing+scalable+backend+systems+%E2%9C%A6;Building+intelligent+AI+%26+LLM+applications;Exploring+distributed+systems+%26+cloud+architecture;Engineering+reliable+software%2C+one+system+at+a+time" alt="Engineering focus animation" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/pari9p">
   <img src="https://img.shields.io/badge/GitHub-pari9p-8F3150?style=for-the-badge&logo=github&logoColor=white"/>
@@ -36,80 +36,100 @@
 
 ---
 
-## ♡ ABOUT ME
+<div align="center">
 
-I'm **Palak O Behl**, a software engineer focused on backend engineering, intelligent systems, and building complete software products.
+## ♡ THE ENGINEERING PROFILE
 
-My primary engineering interests lie in designing robust backend architectures, developing scalable APIs, working with distributed systems, and building AI-powered applications.
+<sub>ONE ENGINEERING MINDSET · MULTIPLE DOMAINS · REAL PROJECTS</sub>
 
-I enjoy working across the software engineering lifecycle — from architecture and data processing to application development, automation, testing, and deployment.
+</div>
 
-- ♡ **Backend Engineering:** APIs, service architecture, asynchronous processing, and distributed systems.
-- ♡ **AI & LLM Engineering:** LLM-powered applications, retrieval systems, AI workflows, and intelligent platforms.
-- ♡ **Systems Engineering:** Scalability, performance, security, reliability, and system design.
-- ♡ **Software Development:** Full-stack applications, mobile development, automation, and testing.
+I'm **Palak O Behl**, a software engineer interested in building complete software systems — from backend architecture and distributed processing to intelligent applications and user-facing products.
 
-My approach: understand the system, design it thoughtfully, build it reliably, and keep improving it.
+My work spans backend development, AI and LLM engineering, cloud-native systems, full-stack applications, mobile development, and quality engineering.
 
----
+I enjoy understanding how systems work beneath the interface: how data moves, how services communicate, how applications scale, and how software can become more reliable, secure, and maintainable.
 
-## ♡ ENGINEERING FOCUS
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
-### ◈ Backend Engineering
+### ◈ SYSTEMS & BACKEND
 
-- REST API design and development
-- Backend architecture
+- REST API architecture
 - Distributed systems
-- Event-driven architecture
-- Asynchronous processing
-- Caching and background jobs
-- Database integration
-- Performance and reliability
+- Event-driven processing
+- Asynchronous workloads
+- Database design
+- Authentication and security
+- Caching and performance
 
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
-### ◈ AI & Intelligent Systems
+### ◈ AI & INTELLIGENT SYSTEMS
 
-- LLM application development
-- AI agent workflows
-- Retrieval and indexing systems
-- AI orchestration
+- LLM-powered applications
+- Agent orchestration
+- Retrieval and indexing
+- AI workflow design
 - Machine learning platforms
-- Privacy-preserving ML
-- Intelligent application architecture
+- Privacy-preserving computation
+- Intelligent recommendations
+
+</td>
+<td width="50%" rowspan="2" align="center" valign="middle">
+
+<pre>
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░████████░░░░░░░░░░
+░░░░░░░░░░░░░░░░░░░░░░██████████████░░░░░░░░
+░░░░░░░░░░░░░░████░░░░██████████████████░░░░░░
+░░░░░░░░░░██████████████████████████████░░░░░░
+░░░░░░██████████████████░░░░░░████████░░░░░░░░
+░░░░██████████████████████░░░░██████░░░░░░░░░░
+░░████████████████████████░░██████░░░░░░░░░░░░
+░░░░░░████████████████████░░██████░░░░████░░░░
+░░░░░░██████████████████░░░░██████░░░░░░████░░
+░░░░░░░░████████████████░░░░██████░░░░░░██████
+░░░░░░████████████████░░░░░░██████░░░░░░██████
+░░░░░░██████████████░░░░░░░░████████████████░░
+░░░░░░░░██████████░░░░░░░░░░██████████████░░░░
+░░░░░░░░░░░░░░████░░░░░░░░░░░░████████░░░░░░░░
+░░░░░░░░░░░░░░████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░░░██████░░░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░░░██████████░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░░░██████████████░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░░██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+</pre>
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
-### ◈ Infrastructure & Systems
-
-- Cloud-native applications
-- Redis and Kafka
-- Containerized services
-- CI/CD workflows
-- System design
-- Security and reliability
-- Performance engineering
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Broader Software Engineering
+### ◈ APPLICATION ENGINEERING
 
 - Full-stack development
-- Mobile applications
-- API automation
-- Quality engineering
-- Performance testing
-- Integration testing
-- Developer tooling
+- Cross-platform mobile apps
+- Responsive interfaces
+- Real-time communication
+- Application architecture
+- Product-focused development
+
+</td>
+<td width="25%" valign="top">
+
+### ◈ QUALITY & INFRASTRUCTURE
+
+- API and integration testing
+- Performance and load testing
+- Automation frameworks
+- Containerized environments
+- CI/CD workflows
+- Cloud-native deployment
+- Reliability engineering
 
 </td>
 </tr>
@@ -117,35 +137,19 @@ My approach: understand the system, design it thoughtfully, build it reliably, a
 
 ---
 
-## ♡ TECH STACK
-
 <div align="center">
 
-### Languages
+## ♡ ENGINEERING WORKSPACE
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp&theme=dark" />
-
-### Backend & Frameworks
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,prisma&theme=dark" />
-
-### Databases & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=redis,postgres,mongodb,docker,kafka&theme=dark" />
-
-### AI, Tools & Development
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,linux,postman&theme=dark" />
+<sub>A PROJECT-CENTRIC VIEW OF MY ENGINEERING WORK</sub>
 
 </div>
 
----
+My repositories are organized around different engineering disciplines. Each project below includes its purpose, notable capabilities, and the technologies documented in its repository.
 
-## ♡ SELECTED ENGINEERING WORK
+### 01 / BACKEND & DISTRIBUTED SYSTEMS
 
-A selection of projects across backend systems, AI engineering, and software development.
-
-### ◈ BACKEND & DISTRIBUTED SYSTEMS
+<sub>API DESIGN · SERVICE ARCHITECTURE · DATA PROCESSING · EVENT-DRIVEN SYSTEMS</sub>
 
 <table>
 <tr>
@@ -153,42 +157,66 @@ A selection of projects across backend systems, AI engineering, and software dev
 
 **[Real-Time Event Processing System](https://github.com/backend-with-palak/Real-Time-Event-Processing-System-using-Spring-Kafka)**
 
-Event-driven backend engineering with Spring and Kafka.
+Event-driven processing with producer-consumer workflows, retryable topics, dead-letter handling, partition-aware processing, and secure Kafka communication.
 
-`Java` `Spring` `Kafka`
+`Java 17` `Spring Boot` `Spring Kafka` `Apache Kafka` `Maven` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-**[FastAPI + Redis Background Tasks](https://github.com/backend-with-palak/Python-FastAPI-Redis-Background-Tasks)**
+**[Python FastAPI + Redis Background Tasks](https://github.com/backend-with-palak/Python-FastAPI-Redis-Background-Tasks)**
 
-Backend application focused on asynchronous background processing.
+Backend application featuring asynchronous background processing, Redis caching, authentication, rate limiting, health checks, and API endpoints.
 
-`Python` `FastAPI` `Redis`
+`Python` `FastAPI` `PostgreSQL` `Redis` `Pydantic` `Docker` `pytest`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Cloud-Native Voting Platform](https://github.com/backend-with-palak/cloud-native-voting-platform)**
+**[Node Express Prisma API](https://github.com/backend-with-palak/node-express-prisma-api)**
 
-A cloud-native application demonstrating platform engineering.
+REST API implementation with authentication, article and user management, full-text search, validation, rate limiting, health checks, and metrics.
+
+`Node.js` `Express` `TypeScript` `Prisma` `PostgreSQL` `JWT` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-**[Node Express Prisma API](https://github.com/backend-with-palak/node-express-prisma-api)**
+**[Cloud-Native Voting Platform](https://github.com/backend-with-palak/cloud-native-voting-platform)**
 
-Backend API development with the Node.js ecosystem.
+Distributed voting application using independently developed services, asynchronous vote processing, real-time results, and container-based deployment.
 
-`Node.js` `Express` `Prisma`
+`Python Flask` `Node.js` `Express` `.NET Core` `Redis` `PostgreSQL` `Socket.io` `Docker` `Kubernetes`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Finance Data Processing & Access Control Backend](https://github.com/pari9p/palak-finance-backend)**
+
+Financial data management API with role-based access, authentication, transaction handling, user administration, and dashboard summaries.
+
+`Node.js` `Express` `TypeScript` `SQLite` `Prisma` `JWT` `Zod`
+
+</td>
+<td width="50%" valign="top">
+
+**[Weather-Feather](https://github.com/pari9p/Weather-Feather)**
+
+Weather data API integrating external weather information with database persistence, city-based retrieval, pagination, sorting, and exception handling.
+
+`Java` `Spring Boot` `Spring Data MongoDB` `MongoDB` `RestTemplate` `OpenWeatherMap API`
 
 </td>
 </tr>
 </table>
 
-### ◈ AI & LLM ENGINEERING
+### 02 / AI, LLM & INTELLIGENT SYSTEMS
+
+<sub>LLM ORCHESTRATION · RETRIEVAL · MACHINE LEARNING · PRIVACY-PRESERVING COMPUTATION</sub>
 
 <table>
 <tr>
@@ -196,285 +224,345 @@ Backend API development with the Node.js ecosystem.
 
 **[LLMChain](https://github.com/Palak-aiml/LLMChain)**
 
-A modular framework for LLM-powered agents, workflows, orchestration, memory, retrieval, and AI applications.
+A modular LLM application framework covering composable chains, agent orchestration, multiple AI providers, memory, retrieval, vector stores, monitoring, evaluation, and deployment workflows.
+
+`Python` `LLM Providers` `FastAPI` `Vector Stores` `Retrieval` `Docker` `CLI`
 
 </td>
 <td width="50%" valign="top">
 
 **[Index_Engine](https://github.com/Palak-aiml/Index_Engine)**
 
-An AI engineering project focused on indexing systems.
+Modular indexing and retrieval framework with pluggable data sources, document management, programmatic querying, and a command-line interface.
+
+`Python` `Custom Indexing` `Search` `CLI`
 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td width="50%" valign="top">
 
-**[Secure ML Platform](https://github.com/backend-with-palak/Secure-ML-Platform-Privacy-Preserving-Machine-Learning-Framework)**
+**[Secure Collaborative AI Platform](https://github.com/backend-with-palak/Secure-Collaborative-AI-Platform)**
 
-Privacy-preserving machine learning framework.
+Privacy-focused collaborative data science using controlled computation, differential privacy, permission management, mock-data exploration, and secure request approval.
+
+`Python` `PySyft` `FastAPI` `Differential Privacy` `RBAC` `Docker` `Kubernetes`
+
+</td>
+<td width="50%" valign="top">
+
+**[Secure ML Platform — Privacy-Preserving ML Framework](https://github.com/backend-with-palak/Secure-ML-Platform-Privacy-Preserving-Machine-Learning-Framework)**
+
+A privacy-preserving machine learning codebase centered on encrypted computation, secure model operations, and computation over protected data.
+
+`Python` `TensorFlow 2` `TF Encrypted` `Secure Multi-Party Computation` `Homomorphic Encryption`
+
+</td>
+</tr>
+<tr>
+<td width="100%" colspan="2">
+
+**PM Internship Recommendation Engine — Three Repository Variants**
+
+A recommendation application for the PM Internship Scheme. It collects candidate education, skills, interests, and location preferences, then suggests relevant internships through a lightweight rule-based recommendation engine.
+
+- [sih-base-code](https://github.com/pari9p/sih-base-code)
+- [sih-base-code-2](https://github.com/pari9p/sih-base-code-2)
+- [sih-base-code-3](https://github.com/pari9p/sih-base-code-3)
+
+`Python` `Flask` `Pandas` `scikit-learn` `HTML5` `CSS3` `JavaScript`
+
+**Engineering strengths:** Profile-based recommendations, structured input collection, responsive interfaces, and a foundation for multilingual adaptation.
 
 </td>
 </tr>
 </table>
 
-### ◈ QUALITY & PERFORMANCE ENGINEERING
+### 03 / FULL-STACK APPLICATIONS & DIGITAL PRODUCTS
 
-- [Enterprise API Test Framework](https://github.com/Palak-test/enterprise-api-test-framework)
-- [Trading Performance Test Suite](https://github.com/Palak-test/trading-performance-test-suite)
-- [FIX Protocol Test Harness](https://github.com/Palak-test/fix-protocol-test-harness)
-- [Trading Backend Test Suite](https://github.com/Palak-test/trading-backend-test-suite)
-- [QA CI/CD Pipeline Template](https://github.com/Palak-test/qa-ci-cd-pipeline-template)
-
-### ◈ FULL-STACK & MOBILE
-
-- [LinkUp](https://github.com/fullstack-with-PALAK/LinkUp)
-- [ShopNest](https://github.com/fullstack-with-PALAK/ShopNest)
-- [Deal-Den](https://github.com/fullstack-with-PALAK/Deal-Den)
-- [Memora](https://github.com/fullstack-with-PALAK/Memora)
-- [SecureChat iOS](https://github.com/palak-ios-play/SecureChat-iOS)
-- [Connectly Mobile](https://github.com/palak-ios-play/connectly-mobile)
-
----
-
-## ♡ MY DEVELOPER TERMINAL
-
-A little terminal from my corner of the internet.
-
-<details>
-<summary><b>♡ Click to open terminal</b></summary>
-
-```bash
-┌──(palak㉿engineering)-[~]
-└─$ whoami
-
-Palak O Behl
-Backend & AI Systems Engineer
-
-└─$ focus
-
-[01] Backend Engineering
-[02] Distributed Systems
-[03] AI / LLM Engineering
-[04] System Design
-[05] Software Development
-
-└─$ current_interests
-
-> Scalable backend architectures
-> Intelligent AI applications
-> Reliable distributed systems
-> Secure software platforms
-> Performance engineering
-
-└─$ philosophy
-
-Build thoughtfully.
-Engineer reliably.
-Keep learning.
-
-└─$ echo "Thanks for visiting! ♡"
-
-Thanks for visiting! ♡
-```
-
-</details>
-
-
-
----
-```text
-                            ████████
-                        ██████████████
-              ████    ██████████████████
-          ██████████████████████████████
-      ██████████████████      ████████
-    ██████████████████████    ██████
-  ████████████████████████  ██████
-      ████████████████████  ██████    ████
-      ██████████████████    ██████      ████
-        ████████████████    ██████      ██████
-      ████████████████      ██████      ██████
-      ██████████████        ████████████████
-        ██████████          ██████████████
-              ████            ████████
-              ████
-              ████
-              ██████
-            ██████████
-          ██████████████
-        ██████████
- ```       
-
----
-
-## ♡ MY GITHUB ECOSYSTEM
-
-I organize my engineering work across focused repositories and organizations.
-
-| Engineering Area | Organization |
-|---|---|
-| AI / Machine Learning | [Palak-aiml](https://github.com/Palak-aiml) |
-| Backend / Cloud | [backend-with-palak](https://github.com/backend-with-palak) |
-| Full-Stack Development | [fullstack-with-PALAK](https://github.com/fullstack-with-PALAK) |
-| QA / Test Automation | [Palak-test](https://github.com/Palak-test) |
-| iOS / Mobile | [palak-ios-play](https://github.com/palak-ios-play) |
-
-
----
-
-## ♡ ENGINEERING SKILL TREE
-
-<div align="center">
+<sub>END-TO-END DEVELOPMENT · PRODUCT LOGIC · AUTHENTICATION · REAL-TIME INTERACTIONS</sub>
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-FF8FAB?style=for-the-badge&logo=serverfault&logoColor=2B1020"/>
+**[LinkUp](https://github.com/fullstack-with-PALAK/LinkUp)**
 
-**BACKEND ENGINEERING**
+Full-stack social platform with user profiles, posts, follows, likes, comments, private messaging, live notifications, and administration features.
 
-APIs · System Design
-
-Distributed Systems
+`MongoDB` `Express` `React` `Node.js` `Redux` `Socket.io` `JWT`
 
 </td>
-<td align="center" width="33%">
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-C9184A?style=for-the-badge&logo=openai&logoColor=white"/>
+**[CraveCart — Food Delivery App](https://github.com/fullstack-with-PALAK/Food-Delivery-App)**
 
-**AI / ML ENGINEERING**
+Food delivery platform with customer and admin applications, product discovery, shopping carts, Stripe payments, order tracking, notifications, and analytics dashboards.
 
-LLMs · AI Workflows
-
-Retrieval · ML Platforms
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/03-8F3150?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-
-**CLOUD & SYSTEMS**
-
-Cloud Architecture
-
-Kafka · Redis · Docker
+`React 18` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` `Stripe` `Recharts`
 
 </td>
 </tr>
 <tr>
-<td align="center">
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/04-FF8FAB?style=for-the-badge&logo=testinglibrary&logoColor=2B1020"/>
+**[ShopNest](https://github.com/fullstack-with-PALAK/ShopNest)**
 
-**QUALITY ENGINEERING**
+MERN e-commerce application with consumer and retailer roles, product management, shopping carts, search, reviews, ratings, and email notifications.
 
-API Testing · Automation
-
-Performance · CI/CD
+`React 19` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Context API`
 
 </td>
-<td align="center">
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/05-C9184A?style=for-the-badge&logo=react&logoColor=white"/>
+**[Memora](https://github.com/fullstack-with-PALAK/Memora)**
 
-**FULL-STACK DEVELOPMENT**
+Memory-sharing application for creating, editing, discovering, and liking image-based memories with responsive interfaces and structured state management.
 
-Frontend · Backend
-
-Application Architecture
+`React` `Redux` `Material UI` `Node.js` `Express` `MongoDB` `Mongoose` `Axios`
 
 </td>
-<td align="center">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/06-8F3150?style=for-the-badge&logo=apple&logoColor=white"/>
+**[Deal-Den](https://github.com/fullstack-with-PALAK/Deal-Den)**
 
-**MOBILE DEVELOPMENT**
+Multi-vendor marketplace supporting shop management, product discovery, checkout, seller dashboards, inventory management, and real-time auctions.
 
-iOS · Mobile Applications
+`React` `Material UI` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Stripe Connect`
 
-Communication Platforms
+</td>
+<td width="50%" valign="top">
+
+**[PayVera Homepage Replica](https://github.com/pari9p/new)**
+
+A responsive static homepage recreation featuring animated navigation, promotional sections, statistics, carousels, testimonials, and scroll-triggered interactions.
+
+`HTML5` `CSS3` `JavaScript` `IntersectionObserver` `Responsive Design`
 
 </td>
 </tr>
 </table>
 
-</div>
+### 04 / WEB EXPERIENCES & FRONTEND ENGINEERING
+
+<sub>INTERACTION DESIGN · RESPONSIVE INTERFACES · ANIMATION · DATA PRESENTATION</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[ScrollScape](https://github.com/pari9p/ScrollScape)**
+
+Scroll-driven web experience using smooth scrolling, parallax effects, synchronized animation, embedded video, and canvas-based visual interactions.
+
+`HTML5` `CSS3` `JavaScript` `GSAP` `ScrollTrigger` `Locomotive Scroll` `Canvas`
+
+</td>
+<td width="50%" valign="top">
+
+**[Palak-News](https://github.com/pari9p/Palak-News)**
+
+News discovery interface with category selection, keyword search, article cards, responsive layouts, and paginated results.
+
+`HTML5` `CSS3` `JavaScript` `Fetch API` `News API` `Font Awesome`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[NEWS-MAN](https://github.com/pari9p/NEWS-MAN)**
+
+React-based news application frontend with a component-oriented structure separating navigation and news presentation.
+
+`React 18` `JavaScript` `Create React App`
+
+</td>
+<td width="50%" valign="top">
+
+**[TechTreks — techTracks](https://github.com/pari9p/techTracks)**
+
+Educational website interface featuring course-oriented pages, navigation, service information, and responsive styling.
+
+`HTML5` `CSS3` `Google Fonts` `Font Awesome`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[TechTrack](https://github.com/pari9p/TechTrack)**
+
+Repository containing a bundled project archive. Its current README does not document the implementation or technology stack, so those details are not assumed here.
+
+`Project Archive` `Technology Stack Not Yet Documented`
+
+</td>
+<td width="50%" valign="top">
+
+**[Profile Repository](https://github.com/pari9p/pari9p)**
+
+The source repository for this GitHub profile, including the README design, visual assets, and profile presentation.
+
+`Markdown` `GitHub README` `HTML` `SVG Assets`
+
+</td>
+</tr>
+</table>
+
+### 05 / MOBILE & COMMUNICATION SYSTEMS
+
+<sub>IOS · CROSS-PLATFORM DEVELOPMENT · REAL-TIME MESSAGING · OFFLINE-FIRST DESIGN</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[SecureChat iOS](https://github.com/palak-ios-play/SecureChat-iOS)**
+
+Privacy-focused messaging application codebase featuring encrypted communication, message management, local encrypted storage, and real-time communication architecture.
+
+`Swift` `UIKit` `MVVM` `Signal Protocol` `SQLCipher` `WebSockets` `REST API`
+
+</td>
+<td width="50%" valign="top">
+
+**[Connectly Mobile](https://github.com/palak-ios-play/connectly-mobile)**
+
+Cross-platform team collaboration application with offline-first data handling, message synchronization, push notification controls, theme management, and performance-focused navigation.
+
+`React Native` `TypeScript` `React Navigation` `WatermelonDB` `AsyncStorage` `WebSockets`
+
+</td>
+</tr>
+<tr>
+<td width="100%" colspan="2">
+
+**[Rocket.Chat Mobile](https://github.com/palak-ios-play/rocket-chat-mobile)**
+
+Mobile client codebase for Rocket.Chat, covering cross-platform messaging application development and mobile client compatibility.
+
+`React Native` `iOS` `Android`
+
+</td>
+</tr>
+</table>
+
+### 06 / QUALITY, TEST AUTOMATION & PERFORMANCE ENGINEERING
+
+<sub>API VALIDATION · BDD · LOAD TESTING · CONTAINERIZED TESTING · FINANCIAL PROTOCOLS</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Enterprise API Test Framework](https://github.com/Palak-test/enterprise-api-test-framework)**
+
+Extensible API automation framework with reusable fixtures, parametrization, plugin discovery, test utilities, and structured reporting.
+
+`Python` `pytest` `Fixtures` `Plugins` `JUnit XML` `Coverage` `YAML` `JSON`
+
+</td>
+<td width="50%" valign="top">
+
+**[Trading Backend Test Suite](https://github.com/Palak-test/trading-backend-test-suite)**
+
+Modular backend testing framework using behavior-driven scenarios, domain models, API and web drivers, reusable fixtures, and Gherkin feature files.
+
+`Python` `pytest` `pytest-bdd` `Gherkin` `Selenium` `REST API Testing`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Trading Performance Test Suite](https://github.com/Palak-test/trading-performance-test-suite)**
+
+Distributed load-testing codebase for HTTP and other protocols, with programmable test scenarios, live performance monitoring, extensibility, and automation support.
+
+`Python 3.11` `Load Testing` `Distributed Testing` `HTTP` `CI/CD` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+**[QA CI/CD Pipeline Template](https://github.com/Palak-test/qa-ci-cd-pipeline-template)**
+
+ContainerLabPy-based tooling for creating isolated, containerized test environments and integrating reusable test utilities into development workflows.
+
+`Python` `Docker` `Containerized Testing` `Test Automation` `CI/CD`
+
+</td>
+</tr>
+<tr>
+<td width="100%" colspan="2">
+
+**[FIX Protocol Test Harness](https://github.com/Palak-test/fix-protocol-test-harness)**
+
+Modular protocol testing utility for parsing and validating FIX messages, managing sessions, handling administrative messages, and producing message statistics.
+
+`Python` `FIX Protocol` `YAML` `JSON` `CLI` `Protocol Validation`
+
+</td>
+</tr>
+</table>
+
+### 07 / EXPERIMENTS & WORKSPACES
+
+<sub>ADDITIONAL REPOSITORIES · EXPERIMENTAL PROJECTS · PRIVATE WORK</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Private Workspace](https://github.com/pari9p/priv)**
+
+A private repository. Project details and technologies are intentionally not displayed in this public profile.
+
+`Private Repository`
+
+</td>
+<td width="50%" valign="top">
+
+**[VR Interaction System — Physics Tools & UX](https://github.com/pari9p/VR-Interaction-System-Physics-Tools-UX-)**
+
+A repository reserved for a VR interaction and physics-oriented project. The repository currently contains no source files, so its implementation and technology stack are not yet documented.
+
+`VR / Interaction Systems` `Implementation Pending`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ♡ MY ENGINEERING TOOLKIT
-
 <div align="center">
 
-| DOMAIN | TOOLKIT |
-|:---|:---|
-| Backend | Node.js · Express · FastAPI · Spring |
-| AI Engineering | LLMs · PyTorch · TensorFlow |
-| Databases | PostgreSQL · MongoDB · Redis |
-| Messaging | Apache Kafka |
-| Cloud & DevOps | Docker · CI/CD · Linux |
-| Testing | pytest · Selenium · API Automation |
-| Development | Git · GitHub · Postman |
+## ♡ THE VISUAL SIDE OF ENGINEERING
+
+<sub>A LITTLE PIXEL ART BETWEEN THE CODE</sub>
 
 </div>
 
----
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3D1025,50:791B40,100:C9184A&height=80&section=footer&text=KEEP%20BUILDING%20%E2%99%A1&fontSize=24&fontColor=FFF0F5&fontAlignY=50" width="100%"/>
-
-<sub>✦ No final level. Just better systems, better ideas, and better code. ✦</sub>
-
-</div>
-
-
----
-
-
-## ♡ A LITTLE GAME?
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Developer%20Break-Heart%20Collector-9D174D?style=for-the-badge&logo=undertale&logoColor=white" />
-
-### Collect a little love while you're here. 🎀
-
-**[♡ PLAY THE HEART COLLECTOR GAME ♡](https://pari9p.github.io/pari9p/)**
-
-<sub>A tiny game made with HTML, CSS and JavaScript.</sub>
-
-</div>
-
-
----
-
-</div><br>
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
----
-
-## ♡ LET'S CONNECT
-
-<div align="center">
-
-<a href="https://github.com/pari9p">
-  <img src="https://img.shields.io/badge/GitHub-My%20Repositories-8F3150?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<sub>✦ Backend at the core. AI in the mix. Engineering in every direction. ✦</sub>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3D1025,50:791B40,100:C9184A&height=90&section=footer" width="100%" />
-
-<sub>Made with ♡, curiosity, and a lot of code.</sub>
-
-</div>
+```text
+                           ████████
+                       ██████████████
+             ████    ██████████████████
+         ██████████████████████████████
+     ██████████████████      ████████
+   ██████████████████████    ██████
+ ████████████████████████  ██████
+     ████████████████████  ██████    ████
+     ██████████████████    ██████      ████
+       ████████████████    ██████      ██████
+     ████████████████      ██████      ██████
+     ██████████████        ████████████████
+       ██████████          ██████████████
+             ████            ████████
+             ████
+             ████
+             ██████
+           ██████████
+         ██████████████
+       ██████████
