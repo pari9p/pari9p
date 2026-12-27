@@ -916,6 +916,83 @@ Thanks for visiting! ♡
 ```
 </details>
 
+---
+
+## ♡ TECH STACK
+
+<div align="center">
+
+### ✧ LANGUAGES & WEB FOUNDATIONS
+
+<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,swift,cs,html,css&theme=dark" />
+
+<sub>Python · Java · JavaScript · TypeScript · Swift · C# · HTML5 · CSS3 · SQL</sub>
+
+---
+
+### ✧ BACKEND & APPLICATION FRAMEWORKS
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,flask,react,redux,prisma&theme=dark" />
+
+<sub>Node.js · Express.js · FastAPI · Flask · Spring Boot · React · React Native · Redux · Prisma · Mongoose · Pydantic</sub>
+
+---
+
+### ✧ FRONTEND & UI ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,materialui,html,css&theme=dark" />
+
+<sub>React · React Native · Vite · Tailwind CSS · Material UI · GSAP · ScrollTrigger · Locomotive Scroll · Axios · Context API</sub>
+
+---
+
+### ✧ DATABASES, CACHING & DATA SYSTEMS
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&theme=dark" />
+
+<sub>PostgreSQL · MongoDB · SQLite · Redis · SQLCipher · WatermelonDB · Spring Data MongoDB</sub>
+
+---
+
+### ✧ AI, MACHINE LEARNING & LLM SYSTEMS
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+
+<sub>PyTorch · TensorFlow · TensorFlow Encrypted · PySyft · scikit-learn · Pandas · LLM Integration · Retrieval Systems · Vector Stores · Agent Orchestration · Differential Privacy · Secure Multi-Party Computation</sub>
+
+---
+
+### ✧ DISTRIBUTED SYSTEMS & COMMUNICATION
+
+<img src="https://skillicons.dev/icons?i=kafka,docker,kubernetes&theme=dark" />
+
+<sub>Apache Kafka · Spring Kafka · Socket.IO · WebSockets · REST APIs · FIX Protocol · Signal Protocol · Background Tasks · Event-Driven Architecture · Producer–Consumer Systems</sub>
+
+---
+
+### ✧ CLOUD, DEVOPS & DEVELOPER TOOLS
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,postman,maven,jenkins&theme=dark" />
+
+<sub>Docker · Kubernetes · Docker Swarm · Linux · Git · GitHub · Postman · Maven · Poetry · CI/CD · ContainerLabPy</sub>
+
+---
+
+### ✧ TESTING & QUALITY ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=pytest,selenium,githubactions&theme=dark" />
+
+<sub>Pytest · pytest-bdd · Gherkin · Selenium · API Testing · Integration Testing · Performance Testing · Load Testing · JUnit XML · Test Automation · YAML · JSON</sub>
+
+---
+
+### ✧ INTEGRATIONS & PRODUCT TECHNOLOGIES
+
+<sub>JWT Authentication · Stripe · Stripe Connect · News API · OpenWeatherMap API · Google Fonts · Font Awesome · Recharts · Multer · Helmet · Rate Limiting · Intersection Observer</sub>
+
+</div>
+
+---
 ## ♡ THE VISUAL SIDE OF ENGINEERING
 
 <sub>A LITTLE PIXEL ART BETWEEN THE CODE</sub>
