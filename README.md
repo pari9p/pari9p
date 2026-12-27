@@ -149,72 +149,125 @@ My repositories are organized around different engineering disciplines. Each pro
 
 
 
-### 01 / BACKEND & DISTRIBUTED SYSTEM
+
+### 01 / BACKEND & DISTRIBUTED SYSTEMS
 
 <sub>API DESIGN · SERVICE ARCHITECTURE · DATA PROCESSING · EVENT-DRIVEN SYSTEMS</sub>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**[Real-Time Event Processing System](https://github.com/backend-with-palak/Real-Time-Event-Processing-System-using-Spring-Kafka)**
+[**Real-Time Event Processing System**](https://github.com/backend-with-palak/Real-Time-Event-Processing-System-using-Spring-Kafka)
 
 Event-driven processing with producer-consumer workflows, retryable topics, dead-letter handling, partition-aware processing, and secure Kafka communication.
 
-`Java 17` `Spring Boot` `Spring Kafka` `Apache Kafka` `Maven` `Docker`
+<p>
+<img src="https://img.shields.io/badge/Java%2017-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spring%20Kafka-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Apache%20Kafka-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Maven-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Python FastAPI + Redis Background Tasks](https://github.com/backend-with-palak/Python-FastAPI-Redis-Background-Tasks)**
+[**Python FastAPI + Redis Background Tasks**](https://github.com/backend-with-palak/Python-FastAPI-Redis-Background-Tasks)
 
 Backend application featuring asynchronous background processing, Redis caching, authentication, rate limiting, health checks, and API endpoints.
 
-`Python` `FastAPI` `PostgreSQL` `Redis` `Pydantic` `Docker` `pytest`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Redis-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pydantic-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/pytest-FFE600?style=flat-square"/>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-**[Node Express Prisma API](https://github.com/backend-with-palak/node-express-prisma-api)**
+[**Node Express Prisma API**](https://github.com/backend-with-palak/node-express-prisma-api)
 
 REST API implementation with authentication, article and user management, full-text search, validation, rate limiting, health checks, and metrics.
 
-`Node.js` `Express` `TypeScript` `Prisma` `PostgreSQL` `JWT` `Docker`
+<p>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/TypeScript-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Prisma-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Cloud-Native Voting Platform](https://github.com/backend-with-palak/cloud-native-voting-platform)**
+[**Cloud-Native Voting Platform**](https://github.com/backend-with-palak/cloud-native-voting-platform)
 
 Distributed voting application using independently developed services, asynchronous vote processing, real-time results, and container-based deployment.
 
-`Python Flask` `Node.js` `Express` `.NET Core` `Redis` `PostgreSQL` `Socket.io` `Docker` `Kubernetes`
+<p>
+<img src="https://img.shields.io/badge/Python%20Flask-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/.NET%20Core-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Redis-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Socket.io-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kubernetes-3D5AFE?style=flat-square"/>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-**[Finance Data Processing & Access Control Backend](https://github.com/pari9p/palak-finance-backend)**
+[**Finance Data Processing & Access Control Backend**](https://github.com/pari9p/palak-finance-backend)
 
 Financial data management API with role-based access, authentication, transaction handling, user administration, and dashboard summaries.
 
-`Node.js` `Express` `TypeScript` `SQLite` `Prisma` `JWT` `Zod`
+<p>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/TypeScript-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQLite-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Prisma-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Zod-FFE600?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Weather-Feather](https://github.com/pari9p/Weather-Feather)**
+[**Weather-Feather**](https://github.com/pari9p/Weather-Feather)
 
 Weather data API integrating external weather information with database persistence, city-based retrieval, pagination, sorting, and exception handling.
 
-`Java` `Spring Boot` `Spring Data MongoDB` `MongoDB` `RestTemplate` `OpenWeatherMap API`
+<p>
+<img src="https://img.shields.io/badge/Java-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Spring%20Data%20MongoDB-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/RestTemplate-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenWeatherMap%20API-00C8FF?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 </table>
+
+
 
 ### 02 / AI, LLM & INTELLIGENT SYSTEMS
 
@@ -224,40 +277,67 @@ Weather data API integrating external weather information with database persiste
 <tr>
 <td width="50%" valign="top">
 
-**[LLMChain](https://github.com/Palak-aiml/LLMChain)**
+[**LLMChain**](https://github.com/Palak-aiml/LLMChain)
 
 A modular LLM application framework covering composable chains, agent orchestration, multiple AI providers, memory, retrieval, vector stores, monitoring, evaluation, and deployment workflows.
 
-`Python` `LLM Providers` `FastAPI` `Vector Stores` `Retrieval` `Docker` `CLI`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM%20Providers-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vector%20Stores-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Retrieval-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CLI-FFE600?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Index_Engine](https://github.com/Palak-aiml/Index_Engine)**
+[**Index_Engine**](https://github.com/Palak-aiml/Index_Engine)
 
 Modular indexing and retrieval framework with pluggable data sources, document management, programmatic querying, and a command-line interface.
 
-`Python` `Custom Indexing` `Search` `CLI`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Custom%20Indexing-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Search-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/CLI-FFE600?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Secure Collaborative AI Platform](https://github.com/backend-with-palak/Secure-Collaborative-AI-Platform)**
+[**Secure Collaborative AI Platform**](https://github.com/backend-with-palak/Secure-Collaborative-AI-Platform)
 
 Privacy-focused collaborative data science using controlled computation, differential privacy, permission management, mock-data exploration, and secure request approval.
 
-`Python` `PySyft` `FastAPI` `Differential Privacy` `RBAC` `Docker` `Kubernetes`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/PySyft-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Differential%20Privacy-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/RBAC-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kubernetes-3D5AFE?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Secure ML Platform — Privacy-Preserving ML Framework](https://github.com/backend-with-palak/Secure-ML-Platform-Privacy-Preserving-Machine-Learning-Framework)**
+[**Secure ML Platform — Privacy-Preserving ML Framework**](https://github.com/backend-with-palak/Secure-ML-Platform-Privacy-Preserving-Machine-Learning-Framework)
 
 A privacy-preserving machine learning codebase centered on encrypted computation, secure model operations, and computation over protected data.
 
-`Python` `TensorFlow 2` `TF Encrypted` `Secure Multi-Party Computation` `Homomorphic Encryption`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/TensorFlow%202-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/TF%20Encrypted-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Secure%20Multi--Party%20Computation-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Homomorphic%20Encryption-D500F9?style=flat-square"/>
+</p>
 
 </td>
 </tr>
@@ -272,7 +352,15 @@ A recommendation application for the PM Internship Scheme. It collects candidate
 - [sih-base-code-2](https://github.com/pari9p/sih-base-code-2)
 - [sih-base-code-3](https://github.com/pari9p/sih-base-code-3)
 
-`Python` `Flask` `Pandas` `scikit-learn` `HTML5` `CSS3` `JavaScript`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Flask-FF00A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pandas-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/scikit--learn-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTML5-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square"/>
+</p>
 
 **Engineering strengths:** Profile-based recommendations, structured input collection, responsive interfaces, and a foundation for multilingual adaptation.
 
@@ -288,60 +376,110 @@ A recommendation application for the PM Internship Scheme. It collects candidate
 <tr>
 <td width="50%" valign="top">
 
-**[LinkUp](https://github.com/fullstack-with-PALAK/LinkUp)**
+[**LinkUp**](https://github.com/fullstack-with-PALAK/LinkUp)
 
 Full-stack social platform with user profiles, posts, follows, likes, comments, private messaging, live notifications, and administration features.
 
-`MongoDB` `Express` `React` `Node.js` `Redux` `Socket.io` `JWT`
+<p>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Redux-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Socket.io-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-FF1493?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[CraveCart — Food Delivery App](https://github.com/fullstack-with-PALAK/Food-Delivery-App)**
+[**CraveCart — Food Delivery App**](https://github.com/fullstack-with-PALAK/Food-Delivery-App)
 
 Food delivery platform with customer and admin applications, product discovery, shopping carts, Stripe payments, order tracking, notifications, and analytics dashboards.
 
-`React 18` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` `Stripe` `Recharts`
+<p>
+<img src="https://img.shields.io/badge/React%2018-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vite-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mongoose-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Stripe-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Recharts-245BFF?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[ShopNest](https://github.com/fullstack-with-PALAK/ShopNest)**
+[**ShopNest**](https://github.com/fullstack-with-PALAK/ShopNest)
 
 MERN e-commerce application with consumer and retailer roles, product management, shopping carts, search, reviews, ratings, and email notifications.
 
-`React 19` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Context API`
+<p>
+<img src="https://img.shields.io/badge/React%2019-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-00E5FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mongoose-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Context%20API-B026FF?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Memora](https://github.com/fullstack-with-PALAK/Memora)**
+[**Memora**](https://github.com/fullstack-with-PALAK/Memora)
 
 Memory-sharing application for creating, editing, discovering, and liking image-based memories with responsive interfaces and structured state management.
 
-`React` `Redux` `Material UI` `Node.js` `Express` `MongoDB` `Mongoose` `Axios`
+<p>
+<img src="https://img.shields.io/badge/React-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Redux-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Material%20UI-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mongoose-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Axios-D500F9?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Deal-Den](https://github.com/fullstack-with-PALAK/Deal-Den)**
+[**Deal-Den**](https://github.com/fullstack-with-PALAK/Deal-Den)
 
 Multi-vendor marketplace supporting shop management, product discovery, checkout, seller dashboards, inventory management, and real-time auctions.
 
-`React` `Material UI` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Stripe Connect`
+<p>
+<img src="https://img.shields.io/badge/React-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Material%20UI-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-A8FF00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Express-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mongoose-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Stripe%20Connect-D500F9?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[PayVera Homepage Replica](https://github.com/pari9p/new)**
+[**PayVera Homepage Replica**](https://github.com/pari9p/new)
 
 A responsive static homepage recreation featuring animated navigation, promotional sections, statistics, carousels, testimonials, and scroll-triggered interactions.
 
-`HTML5` `CSS3` `JavaScript` `IntersectionObserver` `Responsive Design`
+<p>
+<img src="https://img.shields.io/badge/HTML5-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/IntersectionObserver-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Responsive%20Design-FF1493?style=flat-square"/>
+</p>
 
 </td>
 </tr>
@@ -355,60 +493,92 @@ A responsive static homepage recreation featuring animated navigation, promotion
 <tr>
 <td width="50%" valign="top">
 
-**[ScrollScape](https://github.com/pari9p/ScrollScape)**
+[**ScrollScape**](https://github.com/pari9p/ScrollScape)
 
 Scroll-driven web experience using smooth scrolling, parallax effects, synchronized animation, embedded video, and canvas-based visual interactions.
 
-`HTML5` `CSS3` `JavaScript` `GSAP` `ScrollTrigger` `Locomotive Scroll` `Canvas`
+<p>
+<img src="https://img.shields.io/badge/HTML5-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/GSAP-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/ScrollTrigger-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Locomotive%20Scroll-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Canvas-D500F9?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Palak-News](https://github.com/pari9p/Palak-News)**
+[**Palak-News**](https://github.com/pari9p/Palak-News)
 
 News discovery interface with category selection, keyword search, article cards, responsive layouts, and paginated results.
 
-`HTML5` `CSS3` `JavaScript` `Fetch API` `News API` `Font Awesome`
+<p>
+<img src="https://img.shields.io/badge/HTML5-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/Fetch%20API-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/News%20API-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Font%20Awesome-D500F9?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[NEWS-MAN](https://github.com/pari9p/NEWS-MAN)**
+[**NEWS-MAN**](https://github.com/pari9p/NEWS-MAN)
 
 React-based news application frontend with a component-oriented structure separating navigation and news presentation.
 
-`React 18` `JavaScript` `Create React App`
+<p>
+<img src="https://img.shields.io/badge/React%2018-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/Create%20React%20App-00E676?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[TechTreks — techTracks](https://github.com/pari9p/techTracks)**
+[**TechTreks — techTracks**](https://github.com/pari9p/techTracks)
 
 Educational website interface featuring course-oriented pages, navigation, service information, and responsive styling.
 
-`HTML5` `CSS3` `Google Fonts` `Font Awesome`
+<p>
+<img src="https://img.shields.io/badge/HTML5-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/CSS3-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google%20Fonts-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Font%20Awesome-D500F9?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[TechTrack](https://github.com/pari9p/TechTrack)**
+[**TechTrack**](https://github.com/pari9p/TechTrack)
 
 Repository containing a bundled project archive. Its current README does not document the implementation or technology stack, so those details are not assumed here.
 
-`Project Archive` `Technology Stack Not Yet Documented`
+<p>
+<img src="https://img.shields.io/badge/Project%20Archive-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Technology%20Stack%20Not%20Yet%20Documented-FF5E00?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Profile Repository](https://github.com/pari9p/pari9p)**
+[**Profile Repository**](https://github.com/pari9p/pari9p)
 
 The source repository for this GitHub profile, including the README design, visual assets, and profile presentation.
 
-`Markdown` `GitHub README` `HTML` `SVG Assets`
+<p>
+<img src="https://img.shields.io/badge/Markdown-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/GitHub%20README-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTML-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/SVG%20Assets-00E676?style=flat-square"/>
+</p>
 
 </td>
 </tr>
@@ -422,31 +592,50 @@ The source repository for this GitHub profile, including the README design, visu
 <tr>
 <td width="50%" valign="top">
 
-**[SecureChat iOS](https://github.com/palak-ios-play/SecureChat-iOS)**
+[**SecureChat iOS**](https://github.com/palak-ios-play/SecureChat-iOS)
 
 Privacy-focused messaging application codebase featuring encrypted communication, message management, local encrypted storage, and real-time communication architecture.
 
-`Swift` `UIKit` `MVVM` `Signal Protocol` `SQLCipher` `WebSockets` `REST API`
+<p>
+<img src="https://img.shields.io/badge/Swift-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/UIKit-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/MVVM-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Signal%20Protocol-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQLCipher-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/WebSockets-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20API-FFE600?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Connectly Mobile](https://github.com/palak-ios-play/connectly-mobile)**
+[**Connectly Mobile**](https://github.com/palak-ios-play/connectly-mobile)
 
 Cross-platform team collaboration application with offline-first data handling, message synchronization, push notification controls, theme management, and performance-focused navigation.
 
-`React Native` `TypeScript` `React Navigation` `WatermelonDB` `AsyncStorage` `WebSockets`
+<p>
+<img src="https://img.shields.io/badge/React%20Native-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/TypeScript-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/React%20Navigation-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/WatermelonDB-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/AsyncStorage-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/WebSockets-00E676?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="100%" colspan="2">
 
-**[Rocket.Chat Mobile](https://github.com/palak-ios-play/rocket-chat-mobile)**
+[**Rocket.Chat Mobile**](https://github.com/palak-ios-play/rocket-chat-mobile)
 
 Mobile client codebase for Rocket.Chat, covering cross-platform messaging application development and mobile client compatibility.
 
-`React Native` `iOS` `Android`
+<p>
+<img src="https://img.shields.io/badge/React%20Native-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/iOS-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Android-00E676?style=flat-square"/>
+</p>
 
 </td>
 </tr>
@@ -460,51 +649,87 @@ Mobile client codebase for Rocket.Chat, covering cross-platform messaging applic
 <tr>
 <td width="50%" valign="top">
 
-**[Enterprise API Test Framework](https://github.com/Palak-test/enterprise-api-test-framework)**
+[**Enterprise API Test Framework**](https://github.com/Palak-test/enterprise-api-test-framework)
 
 Extensible API automation framework with reusable fixtures, parametrization, plugin discovery, test utilities, and structured reporting.
 
-`Python` `pytest` `Fixtures` `Plugins` `JUnit XML` `Coverage` `YAML` `JSON`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/pytest-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/Fixtures-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Plugins-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JUnit%20XML-FF5E00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Coverage-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/YAML-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JSON-D500F9?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[Trading Backend Test Suite](https://github.com/Palak-test/trading-backend-test-suite)**
+[**Trading Backend Test Suite**](https://github.com/Palak-test/trading-backend-test-suite)
 
 Modular backend testing framework using behavior-driven scenarios, domain models, API and web drivers, reusable fixtures, and Gherkin feature files.
 
-`Python` `pytest` `pytest-bdd` `Gherkin` `Selenium` `REST API Testing`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/pytest-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/pytest--bdd-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gherkin-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Selenium-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20API%20Testing-FF5E00?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Trading Performance Test Suite](https://github.com/Palak-test/trading-performance-test-suite)**
+[**Trading Performance Test Suite**](https://github.com/Palak-test/trading-performance-test-suite)
 
 Distributed load-testing codebase for HTTP and other protocols, with programmable test scenarios, live performance monitoring, extensibility, and automation support.
 
-`Python 3.11` `Load Testing` `Distributed Testing` `HTTP` `CI/CD` `Docker`
+<p>
+<img src="https://img.shields.io/badge/Python%203.11-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Load%20Testing-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Distributed%20Testing-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTTP-00E676?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI%2FCD-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[QA CI/CD Pipeline Template](https://github.com/Palak-test/qa-ci-cd-pipeline-template)**
+[**QA CI/CD Pipeline Template**](https://github.com/Palak-test/qa-ci-cd-pipeline-template)
 
 ContainerLabPy-based tooling for creating isolated, containerized test environments and integrating reusable test utilities into development workflows.
 
-`Python` `Docker` `Containerized Testing` `Test Automation` `CI/CD`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Containerized%20Testing-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/Test%20Automation-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI%2FCD-FF5E00?style=flat-square"/>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="100%" colspan="2">
 
-**[FIX Protocol Test Harness](https://github.com/Palak-test/fix-protocol-test-harness)**
+[**FIX Protocol Test Harness**](https://github.com/Palak-test/fix-protocol-test-harness)
 
 Modular protocol testing utility for parsing and validating FIX messages, managing sessions, handling administrative messages, and producing message statistics.
 
-`Python` `FIX Protocol` `YAML` `JSON` `CLI` `Protocol Validation`
+<p>
+<img src="https://img.shields.io/badge/Python-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FIX%20Protocol-FF1493?style=flat-square"/>
+<img src="https://img.shields.io/badge/YAML-245BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/JSON-D500F9?style=flat-square"/>
+<img src="https://img.shields.io/badge/CLI-FFE600?style=flat-square"/>
+<img src="https://img.shields.io/badge/Protocol%20Validation-00E676?style=flat-square"/>
+</p>
 
 </td>
 </tr>
@@ -518,20 +743,25 @@ Modular protocol testing utility for parsing and validating FIX messages, managi
 <tr>
 <td width="50%" valign="top">
 
-**[Private Workspace](https://github.com/pari9p/priv)**
+[**Private Workspace**](https://github.com/pari9p/priv)
 
 A private repository. Project details and technologies are intentionally not displayed in this public profile.
 
-`Private Repository`
+<p>
+<img src="https://img.shields.io/badge/Private%20Repository-FF1493?style=flat-square"/>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-**[VR Interaction System — Physics Tools & UX](https://github.com/pari9p/VR-Interaction-System-Physics-Tools-UX-)**
+[**VR Interaction System — Physics Tools & UX**](https://github.com/pari9p/VR-Interaction-System-Physics-Tools-UX-)
 
 A repository reserved for a VR interaction and physics-oriented project. The repository currently contains no source files, so its implementation and technology stack are not yet documented.
 
-`VR / Interaction Systems` `Implementation Pending`
+<p>
+<img src="https://img.shields.io/badge/VR%20%2F%20Interaction%20Systems-B026FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Implementation%20Pending-FF5E00?style=flat-square"/>
+</p>
 
 </td>
 </tr>
