@@ -147,7 +147,9 @@ I enjoy understanding how systems work beneath the interface: how data moves, ho
 
 My repositories are organized around different engineering disciplines. Each project below includes its purpose, notable capabilities, and the technologies documented in its repository.
 
-### 01 / BACKEND & DISTRIBUTED SYSTEMS
+
+
+### 01 / BACKEND & DISTRIBUTED SYSTEM
 
 <sub>API DESIGN · SERVICE ARCHITECTURE · DATA PROCESSING · EVENT-DRIVEN SYSTEMS</sub>
 
@@ -535,7 +537,52 @@ A repository reserved for a VR interaction and physics-oriented project. The rep
 </tr>
 </table>
 
----
+
+## ♡ MY GITHUB ECOSYSTEM
+
+<p align="center">
+  I organize my engineering work across focused repositories and organizations.
+</p>
+
+<div align="center">
+  
+<table width="100%"> <tr> <td width="17%" align="right" valign="middle">
+
+<a href="https://github.com/Palak-aiml"><b><b><span style="white-space:nowrap;">✧&nbsp;AI&nbsp;/&nbsp;MACHINE&nbsp;LEARNING</span></b></b></a><br/>
+<sub>Palak-aiml ↗</sub>
+
+<br/><br/><br/>
+
+<a href="https://github.com/backend-with-palak"><b>✧ BACKEND / CLOUD</b></a><br/>
+<sub>backend-with-palak ↗</sub>
+
+</td>
+
+<td width="46%" align="center" valign="middle">
+<img src="https://github.com/pari9p/pari9p/raw/main/assets/pixel-heart.svg" width="360" alt="Pink pixel heart"/>
+</td>
+
+<td width="37%" align="left" valign="middle">
+
+<a href="https://github.com/fullstack-with-PALAK"><b>✧ FULL-STACK DEVELOPMENT</b></a><br/>
+<sub>fullstack-with-PALAK ↗</sub>
+
+<br/><br/><br/>
+
+<a href="https://github.com/Palak-test"><b>✧ QA / TEST AUTOMATION</b></a><br/>
+<sub>Palak-test ↗</sub>
+
+<br/><br/><br/>
+
+<a href="https://github.com/palak-ios-play"><b>✧ iOS / MOBILE</b></a><br/>
+<sub>palak-ios-play ↗</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
 
 <div align="center">
 
@@ -545,37 +592,6 @@ A repository reserved for a VR interaction and physics-oriented project. The rep
 
 </div>
 
-## ♡ MY GITHUB ECOSYSTEM
-
-I organize my engineering work across focused repositories and organizations.
-
-<table width="100%">
-<tr>
-<td width="37%" valign="middle">
-
-| Engineering Area | Organization |
-|---|---|
-| AI / Machine Learning | [Palak-aiml](https://github.com/Palak-aiml) |
-| Backend / Cloud | [backend-with-palak](https://github.com/backend-with-palak) |
-| Full-Stack Development | [fullstack-with-PALAK](https://github.com/fullstack-with-PALAK) |
-| QA / Test Automation | [Palak-test](https://github.com/Palak-test) |
-| iOS / Mobile | [palak-ios-play](https://github.com/palak-ios-play) |
-
-</td>
-
-<td width="26%" align="center" valign="middle">
-
-<img src="./assets/pixel-heart.png" width="230" alt="Pixel heart"/>
-
-</td>
-
-<td width="37%" valign="middle">
-
-<!-- Add additional ecosystem content here if desired -->
-
-</td>
-</tr>
-</table>
 
 ```text
                            ████████
