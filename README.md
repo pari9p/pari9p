@@ -850,7 +850,71 @@ A repository reserved for a VR interaction and physics-oriented project. The rep
 
 ---
 
+## ♡ MY DEVELOPER TERMINAL
 
+A little terminal from my corner of the internet.
+
+<details>
+<summary><b>♡ Click to open terminal</b></summary>
+
+```bash
+┌──(palak㉿engineering)-[~]
+└─$ whoami
+
+Palak O Behl
+Backend & AI Systems Engineer
+
+└─$ focus
+
+[01] Backend Engineering
+[02] Distributed Systems
+[03] AI / LLM Engineering
+[04] System Design
+[05] Software Development
+
+└─$ current_interests
+
+> Scalable backend architectures
+> Intelligent AI applications
+> Reliable distributed systems
+> Secure software platforms
+> Performance engineering
+
+└─$ philosophy
+
+Build thoughtfully.
+Engineer reliably.
+Keep learning.
+
+└─$ echo "Thanks for visiting! ♡"
+
+Thanks for visiting! ♡
+
+└─$ display_logo
+
+                           ████████
+                       ██████████████
+             ████    ██████████████████
+         ██████████████████████████████
+     ██████████████████      ████████
+   ██████████████████████    ██████
+ ████████████████████████  ██████
+     ████████████████████  ██████    ████
+     ██████████████████    ██████      ████
+       ████████████████    ██████      ██████
+     ████████████████      ██████      ██████
+     ██████████████        ████████████████
+       ██████████          ██████████████
+             ████            ████████
+             ████
+             ████
+             ██████
+           ██████████
+         ██████████████
+       ██████████
+       
+```
+</details>
 
 ## ♡ THE VISUAL SIDE OF ENGINEERING
 
